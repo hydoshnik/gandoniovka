@@ -27,6 +27,11 @@ article p{margin:0 0 12px;color:#49483f}
 footer{background:var(--dark);color:#c9c4b8;padding:26px 22px;font:12px/1.6 Arial,sans-serif}
 .foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media(max-width:680px){.grid{grid-template-columns:1fr}.intro{align-items:start;flex-direction:column}.date{text-align:left}}
+
+.archive-secret{position:relative;color:#8c3029;text-decoration:none;border-bottom:1px dotted #8c3029;font-weight:bold}
+.archive-secret:hover,.archive-secret:focus{color:#5d1713;border-bottom-style:solid}
+.hover-note{position:absolute;left:0;bottom:calc(100% + 9px);width:230px;padding:10px 12px;background:#20231f;color:#f5f0e5;border:1px solid #8c3029;box-shadow:0 7px 22px #0003;font:11px/1.45 Arial,sans-serif;letter-spacing:.2px;opacity:0;visibility:hidden;transform:translateY(5px);transition:opacity .18s ease,transform .18s ease,visibility .18s;z-index:5;pointer-events:none}
+.archive-secret:hover .hover-note,.archive-secret:focus .hover-note{opacity:1;visibility:visible;transform:translateY(0)}
 </style>
 </head>
 <body>
@@ -225,7 +230,12 @@ footer{background:var(--dark);color:#c9c4b8;padding:26px 22px;font:12px/1.6 Aria
    <p>Саша участвовал в турнире, когда на экране всех компьютеров одновременно появилось одинаковое приглашение. После этого его место осталось пустым.</p>
    <p>Название игры в протоколе турнира записано как «Ты уже здесь».</p>
    <button class="read" onclick="toggle(this)">Подробнее +</button>
-   <div class="detail">Запись сохранена в городском архиве. В итернете фанаты мистики связывают случай с крипипастой.</div>
+   <div class="detail">Запись сохранена в городском архиве. В интернете фанаты мистики связывают случай с
+      <a class="archive-secret" href="oko.html" aria-label="Открыть архивную крипипасту «Неизвестный игрок»">
+       крипипастой «Неизвестный игрок»
+       <span class="hover-note">Открыть засекреченную архивную запись →</span>
+      </a>.
+    </div>
   </article>
   <article>
    <div class="tag">Архивная запись · 094</div>
